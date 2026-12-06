@@ -1,0 +1,26 @@
+@"
+LoopLab AI - Development Workflow Notes
+
+Project:
+Iterative Reasoning Chatbot
+
+Core workflow:
+1. Receive the user question.
+2. Generate an initial answer.
+3. Review the generated answer.
+4. Evaluate the answer quality.
+5. Refine the answer when required.
+6. Return the final response.
+
+Development observations:
+- Answer generation and evaluation are separate steps.
+- Reviewer feedback supports iterative improvement.
+- Improvement rounds should respect the configured limit.
+- Unit tests should verify the loop engine.
+
+Git workplace practice:
+- Work on a separate feature branch.
+- Inspect changes before staging.
+- Commit only intended files.
+- Push the feature branch for review.
+"@ | Set-Content -Path notes.txt -Encoding utf8
