@@ -24,3 +24,7 @@ Git workplace practice:
 - Commit only intended files.
 - Push the feature branch for review.
 "@ | Set-Content -Path notes.txt -Encoding utf8
+
+
+
+NEWWWWWWWWWWWWWWWWWWWWWWWWW--------------------------------------
